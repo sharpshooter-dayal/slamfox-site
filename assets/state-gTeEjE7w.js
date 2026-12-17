@@ -1,0 +1,1 @@
+var e=e=>e.status===`offered`?`new`:e.status===`declined`||e.status===`expired`?`closed`:`joined`,t=e=>e.status===`accepted`||e.status===`posted`||e.status===`verified`;function n(e,t=Date.now()){return e.status===`verified`?`validated`:e.status===`posted`?`checking`:t>new Date(e.postBy).getTime()+216e5?`missed`:`waiting`}export{t as n,n as r,e as t};

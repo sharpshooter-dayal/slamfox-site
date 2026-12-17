@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin
+Disallow: /creators/dashboard
+Disallow: /creators/review
+
+Sitemap: https://slamfox.com/sitemap.xml
