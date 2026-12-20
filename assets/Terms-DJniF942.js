@@ -1,0 +1,1 @@
+import{a as e}from"./pages-BAM0Q-G8.js";import{t}from"./LegalPage-CCFCTOD-.js";import{in as n}from"./index-DxSA_s4u.js";var r=n();function i(){return(0,r.jsx)(t,{...e})}export{i as default};
