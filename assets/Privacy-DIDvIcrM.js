@@ -1,0 +1,1 @@
+import{i as e}from"./pages-vsrCje6S.js";import{t}from"./LegalPage-D-vuPW39.js";import{on as n}from"./index-DH-rujZK.js";var r=n();function i(){return(0,r.jsx)(t,{...e})}export{i as default};
