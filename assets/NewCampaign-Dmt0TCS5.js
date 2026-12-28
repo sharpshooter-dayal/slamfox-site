@@ -1,0 +1,1 @@
+import{K as e,on as t}from"./index--L69qIaK.js";import"./ui-JYpzCJ7z.js";import"./api-DCZzWHOI.js";import"./referrals-Bt1bPFQ4.js";import n from"./CampaignEditor-3ThEfNPt.js";var r=t();function i(){let[t]=e();return(0,r.jsx)(n,{})}export{i as default};
